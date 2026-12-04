@@ -1,0 +1,6 @@
+{
+  "name": "GymHub BD",
+  "description": "One place to find, compare and join any gym in Dhaka. Compare full prices, try any gym for BDT 300, and join online with a QR pass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
